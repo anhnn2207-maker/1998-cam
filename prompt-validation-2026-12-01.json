@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "provider": "OpenAI built-in image_gen",
+  "samples_per_prompt": 1,
+  "reference_policy": "Input only; approved output used only for later visual comparison.",
+  "summary": {
+    "close": 7,
+    "needs_refinement": 2
+  },
+  "templates": [
+    {
+      "code": "E05",
+      "prompt_sha256": "8fab109852098bad38faab57d811d9ab031d87eca9145ad3e051d1fb71edabf4",
+      "assessment": "needs-refinement",
+      "review": "Đúng xe vàng, trời đỏ và trang phục. Bố cục còn rộng, đầu gối nằm khác phía so với output chốt, vệt cháy film mép trái yếu và mặt tối hơn."
+    },
+    {
+      "code": "E10",
+      "prompt_sha256": "c572bb17aef2d5aa66d463d3bf9545d6369279ab84cb14c9832caa8b74cf0807",
+      "assessment": "close",
+      "review": "Giữ đúng người, áo ren và góc ảnh; thêm nắng sọc và màu ấm đúng hướng. Vị trí/độ rộng sọc sáng khác, mặt và vùng sáng chưa sáng bằng output chốt."
+    },
+    {
+      "code": "E11",
+      "prompt_sha256": "fc10674715f807681d29ca0e8c00b9f45f7a42ec86a225e98312a9043bc50d50",
+      "assessment": "close",
+      "review": "Giữ cảnh quán bar, biểu cảm, trang phục và góc máy; flash ấm và tóc vàng đồng gần output. Da chạy lại ngả cam hơn một chút."
+    },
+    {
+      "code": "E21",
+      "prompt_sha256": "2af48176c2a87208c70bd5d1d1f3baf869ccf4d587fe9c815b4583cabebc26f9",
+      "assessment": "close",
+      "review": "Giữ đúng cảnh và tư thế; tái tạo vệt cháy cam bên trái và bóng teal. Mặt ấm, tối hơn; bụi/xước và độ hạt không trùng hoàn toàn."
+    },
+    {
+      "code": "E24",
+      "prompt_sha256": "09733310af3b270dc8c84f0f1c7f2190a262920ed0627fed24c9e9027d30e022",
+      "assessment": "close",
+      "review": "Giữ đúng tóc buông, khăn cổ, mũ vàng, tay cầm điện thoại và tàu đang chạy. Trời xanh đậm hơn, khuôn mặt chưa sáng bằng output chốt."
+    },
+    {
+      "code": "E27",
+      "prompt_sha256": "67947f8c806f149cb551d5514331769368bdfcf038186348a497b1b2532b8f66",
+      "assessment": "close",
+      "review": "Giữ bố cục, khăn, tóc mái, cassette, poster và trang phục. Màu hồng, nắng ấm và bóng sâu gần output; ảnh chạy lại hơi đậm/ấm hơn."
+    },
+    {
+      "code": "E41",
+      "prompt_sha256": "3e37ae229e123f4ec591181b735dab511ebb197c15f7a2bdb53c3a811405fa22",
+      "assessment": "needs-refinement",
+      "review": "Đã có áo len cổ V, chống má, phòng báo, bóng đèn và mèo. Khung còn rộng hơn; mặt ấm và tối hơn output chốt, bố trí nền chưa trùng."
+    },
+    {
+      "code": "S03",
+      "prompt_sha256": "596a07870e2e871f417e217f74235be3fe8d99cca1bf9f730acaf70a693c5aca",
+      "assessment": "close",
+      "review": "Giữ tư thế quỳ, chu môi, đồ đen và nền GUM. Đèn vàng, trời tối và flash đúng hướng; mặt/tuyết hơi tối và trung tính hơn output chốt."
+    },
+    {
+      "code": "S18",
+      "prompt_sha256": "da538a5ecdb5da75310f206cdf91245f6d34d1f7fd64629cf49d3f99336fd574",
+      "assessment": "close",
+      "review": "Giữ selfie áo phao và mũ đen; tái tạo bóng xanh đêm và sáng amber góc trái. Mặt hơi tối hơn và viền amber rõ hơn output chốt."
+    }
+  ]
+}
