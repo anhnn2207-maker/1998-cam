@@ -1,0 +1,8 @@
+{
+  "code": "E25",
+  "selected": "2026-12-01",
+  "input": "img/E25-input.jpg",
+  "output": "img/E25-output.jpg",
+  "prompt": "prompts/E25.txt",
+  "note": "Owner corrected target from E49 to E25. The output originally supplied under an E49 filename is now the approved E25 warm saturated film example. Prompt visually adapted; exact generation wording not supplied and revised wording not separately rendered."
+}

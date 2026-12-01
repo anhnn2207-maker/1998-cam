@@ -1,8 +1,0 @@
-{
-  "code": "E49",
-  "selected": "2026-12-01",
-  "input": "img/E49-input.jpg",
-  "output": "img/E49-output.jpg",
-  "note": "Owner-selected single-photo warm saturated film example. Reusable prompt adapted to its visible colors and fine grain; exact generation prompt not supplied and revised wording not separately rendered.",
-  "prompt": "prompts/E49.txt"
-}
