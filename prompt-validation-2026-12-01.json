@@ -4,15 +4,16 @@
   "samples_per_prompt": 1,
   "reference_policy": "Input only; approved output used only for later visual comparison.",
   "summary": {
-    "close": 7,
-    "needs_refinement": 2
+    "close_first_pass": 7,
+    "improved_after_refinement": 2
   },
   "templates": [
     {
       "code": "E05",
-      "prompt_sha256": "8fab109852098bad38faab57d811d9ab031d87eca9145ad3e051d1fb71edabf4",
-      "assessment": "needs-refinement",
-      "review": "Đúng xe vàng, trời đỏ và trang phục. Bố cục còn rộng, đầu gối nằm khác phía so với output chốt, vệt cháy film mép trái yếu và mặt tối hơn."
+      "prompt_sha256": "c2ce55019797eda3a1f69d8080851572c906b17f627ebc4e4420138a99a6c5a2",
+      "assessment": "refined-closer",
+      "review": "V3 đưa đầu gối về bên phải, lấy cận hơn và tăng flash trung tính trên mặt, tóc viền cam, trời đỏ và cháy film trái. Bám ảnh bìa hơn V1; góc chân, đường viền cửa và độ sáng vẫn không trùng hoàn toàn.",
+      "selected_version": 3
     },
     {
       "code": "E10",
@@ -46,9 +47,10 @@
     },
     {
       "code": "E41",
-      "prompt_sha256": "3e37ae229e123f4ec591181b735dab511ebb197c15f7a2bdb53c3a811405fa22",
-      "assessment": "needs-refinement",
-      "review": "Đã có áo len cổ V, chống má, phòng báo, bóng đèn và mèo. Khung còn rộng hơn; mặt ấm và tối hơn output chốt, bố trí nền chưa trùng."
+      "prompt_sha256": "97109b75cac1e2abebc4a633cc15b9367208f83c55a2231c1ed69bd7d1b54daa",
+      "assessment": "refined-closer",
+      "review": "V3 giữ khung chân dung cận, chống má bên phải ảnh, áo len cổ V, mèo trắng tiền cảnh và ánh sáng mặt trung tính hơn. Bám ảnh bìa hơn V1; tỷ lệ khuôn mặt, chữ báo và vị trí các vật nền vẫn khác.",
+      "selected_version": 3
     },
     {
       "code": "S03",
@@ -62,5 +64,9 @@
       "assessment": "close",
       "review": "Giữ selfie áo phao và mũ đen; tái tạo bóng xanh đêm và sáng amber góc trái. Mặt hơi tối hơn và viền amber rõ hơn output chốt."
     }
-  ]
+  ],
+  "refinement_samples": {
+    "E05": 3,
+    "E41": 3
+  }
 }
