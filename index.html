@@ -72,8 +72,8 @@
   .fx-blend, .fx-toggle { cursor: pointer; }
 
   /* blend: the input simply dissolves into the output (light blur only) */
-  .fx-blend .before { opacity: 0; filter: blur(3px); transition: opacity 1s ease, filter 1s ease; }
-  .fx-blend.b .before { opacity: 1; filter: blur(0); transition: opacity .9s ease, filter .9s ease; }
+  .fx-blend .before { opacity: 0; filter: blur(3px); transition: opacity .55s cubic-bezier(.4,0,.2,1), filter .55s cubic-bezier(.4,0,.2,1); }
+  .fx-blend.b .before { opacity: 1; filter: blur(0); transition: opacity .5s cubic-bezier(.4,0,.2,1), filter .5s cubic-bezier(.4,0,.2,1); }
 
   /* toggle: iOS switch */
   .tg { position: absolute; left: 0; right: 0; top: 56%; display: grid; justify-items: center; gap: 7px; z-index: 2; pointer-events: none; }
