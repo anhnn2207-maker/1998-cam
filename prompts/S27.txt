@@ -1,0 +1,15 @@
+GEMINI AI PROMPT 
+
+Crea tu propia fotografía con calidad de estudio usando Gemini AI.
+
+Prompt en los comentarios. 
+
+An ultra-realistic cinematic portrait of a person in a snowy winter forest. Using the reference image as a STRICT source, preserve the EXACT likeness, facial structure, body proportions, and natural hair of the person.
+
+The subject wears a thick white knit sweater and a deep blue wool scarf. They are captured in an upper-body portrait, looking calmly to the side as soft snowflakes fall and rest on their hair and shoulders.
+
+The background features beautifully blurred snow-covered trees, adding depth and atmosphere. The lighting is soft, natural, and diffused, casting a cold blue tone over the scene.
+
+The subject's appearance must be IDENTICAL to the reference photo. Only the pose and the clothing are suggested by this text.
+
+cinematic portrait, winter forest, snowfall, cold blue tones, shallow depth of field, film grain, serene mood, natural lighting --v 6.0 --style raw --ar 9:16

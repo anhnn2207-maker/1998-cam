@@ -1,0 +1,40 @@
+👉Hướng dẫn tạo ảnh 
+
+#cinematic
+
+ bằng 
+
+#chatgpt
+
+ 
+
+#gemini
+
+
+- Bước 1: Tải ảnh cá nhân của bạn
+- Bước 2: Nhập câu lệnh có sẵn theo mẫu bên dưới.
+
+Giữ gương mặt giống hệt nhân vật của ảnh tham chiếu này, hãy tạo ảnh theo prompt sau:  
+Một bức ảnh phim 35mm với chất ảnh film grain rõ, mịn và tự nhiên, phong cách cinematic – editorial – high-fashion night portrait, thể hiện vẻ đẹp cô tịch, tinh tế và đầy cảm xúc của đêm tuyết rơi.  
+
+Nhân vật là chàng trai châu Á với gương mặt thanh tú, làn da sáng và đường nét mềm mại, ánh mắt hơi xa xăm, mang vẻ u tĩnh và mơ hồ giữa màn đêm lạnh. Gò má và đầu mũi phản chiếu ánh sáng lam nhẹ của tuyết. Anh có mái tóc đen dày, rối nhẹ, phần mái phủ lòa xòa trên trán và hai bên, trên tóc bám đầy bông tuyết, ánh sáng phản chiếu làm nổi rõ từng sợi.  
+
+Anh mặc áo khoác dạ hoặc len tối màu, chất liệu dày và thật, cổ áo dựng nhẹ. Khăn quàng tối màu quấn nhiều vòng quanh cổ, phủ một lớp tuyết mỏng, tạo cảm giác lạnh giá và thời trang.  
+
+Tư thế: nhân vật đứng giữa tuyết rơi, cơ thể hơi xoay nghiêng sang bên phải, đầu hơi ngẩng lên, ánh nhìn hướng ra xa, môi khẽ hé, biểu cảm trầm tĩnh và suy tư. Góc mặt profile 3/4 nghiêng, ánh sáng chiếu viền nhẹ quanh xương gò má, sống mũi và đường viền cằm, tôn lên hình khối khuôn mặt.  
+
+Góc chụp: medium close-up (nửa người trên), camera đặt thấp hơn tầm mắt, chụp hơi ngước lên, bắt trọn đường nhìn nhân vật và tuyết rơi quanh. Ánh sáng chính chiếu xiên từ phía sau bên trái, tạo rim light lạnh quanh tóc và vai, đồng thời ánh sáng phụ rất nhẹ từ trước để làm nổi khuôn mặt.  
+
+Không gian:  
+– Bối cảnh đêm tối phủ đầy tuyết, nền xanh đen sâu (midnight blue).  
+– Tuyết rơi dày đặc, bông lớn, rõ chi tiết, rơi xiên theo hướng gió, phủ lên tóc, vai và không trung, tạo hiệu ứng film motion grain tự nhiên.  
+– Xa xa có một nguồn sáng trắng xanh mờ (cool light) chiếu ngược, tạo halo sáng nhẹ phía sau đầu nhân vật, khiến các bông tuyết phát sáng mờ ảo.  
+– Một vài bông tuyết gần ống kính out of focus, tạo bokeh mềm, tăng chiều sâu khung hình.  
+
+Ánh sáng: tone cool blue – neutral white, ánh sáng chính từ sau – phụ từ trước mờ, làm nổi da sáng tự nhiên giữa bóng tối. Highlight có film bloom nhẹ, ánh sáng xuyên qua tuyết tạo vệt sáng tan vào không khí, như một khung phim thật quay bằng Kodak Portra 800 hoặc Cinestill 800T.  
+
+Gam màu: chủ đạo đen – xanh lam đậm – trắng tuyết – xám lạnh, tone trung tính lạnh, contrast cao vừa phải, tránh ám vàng. Film grain rõ và mịn, shadow sâu, highlight mờ, màu da sáng nhẹ phản ánh xanh lam, giữ cảm giác thật và điện ảnh.  
+
+Bố cục: nhân vật chiếm khoảng 40 % khung hình, phần còn lại là nền tuyết rơi và ánh sáng đêm. Bông tuyết foreground mờ, tuyết gần mặt rõ, tạo chiều sâu và cảm giác chuyển động tinh tế.  
+
+Ảnh mang vibe 35 mm đêm mùa đông – fashion và cinematic, thể hiện khoảnh khắc nhân vật khẽ ngẩng đầu giữa tuyết rơi, ánh sáng lạnh phản chiếu lên gương mặt, gợi cảm xúc cô đơn, sâu lắng và đẹp như một thước phim analog.

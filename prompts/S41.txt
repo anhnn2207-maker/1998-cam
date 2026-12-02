@@ -1,0 +1,26 @@
+👉Hướng dẫn tạo ảnh 
+
+#cinematic
+
+ bằng 
+
+#gemini
+
+ 
+
+#chatgpt
+
+
+- Bước 1: Tải ảnh cá nhân của bạn
+- Bước 2: Nhập câu lệnh có sẵn theo mẫu bên dưới.
+
+PROMPT – Chân dung trong tuyết với ô trong suốt
+Dựa trên gương mặt tham chiếu của ảnh này, hãy tạo bộ ảnh điện ảnh hai khung hình chụp một người trẻ giữa khung cảnh rừng tuyết trắng, thể hiện bằng chi tiết siêu thực.
+Nhân vật có mái tóc phồng tự nhiên. Nhân vật mặc áo khoác phao trắng, quàng khăn len đỏ dày, tay mang găng tay kín màu đỏ, tay cầm ô trong suốt che tuyết đang rơi. Tuyết phủ nhẹ lên tóc, vai và ô, tạo nên bầu không khí mùa đông yên bình, tĩnh lặng.
+	•	Khung 1: Cận cảnh nửa người — nhân vật nhìn hơi nghiêng sang trái, ánh nhìn nhẹ nhàng, tuyết rơi xung quanh tạo chiều sâu tự nhiên.
+	•	Khung 2: Cận cảnh nửa người - nhân vật nhìn hơi nghiêng sang phải và nhìn hướng lên trời. Một tay đưa ra như đang đón lấy tuyết rơi — ánh sáng tự nhiên phản chiếu lên khuôn mặt, tuyết phủ mỏng trên mái tóc và ô trong, thể hiện cảm xúc trầm lắng và tinh tế. Thể hiện rõ chi tiết tay cầm ô
+
+Phông nền là rừng phủ tuyết mờ ảo của buổi xế chiều ở phía sau, tạo cảm giác sâu và lạnh dịu.
+Ánh sáng: ánh sáng tự nhiên khuếch tán, tông màu lạnh, độ tương phản nhẹ.
+Phong cách: điện ảnh, chân thực, tông lạnh mùa đông, độ sâu trường ảnh nông, hạt film mịn.
+Bố cục: khung dọc 9:16, hai khung xếp trên dưới như một bộ ảnh điện ảnh liên tục, giữ cùng tông ánh sáng và bầu không khí tuyết rơi xuyên suốt.

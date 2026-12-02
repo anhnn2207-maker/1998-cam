@@ -1,0 +1,6 @@
+1. Open Gemini App/Website
+2. Upload Your Photo
+3. Copy & Paste this prompt:
+
+Ultra-realistic cinematic of a handsome young Vietnamese man dressed as Santa Claus, wearing a luxurious red and white Santa suit with soft fur details, black leather belt, and Santa hat. His face is warm and charming, with a confident gentle smile, realistic skin texture, and natural lighting. He carries a large red gift sack slung over one shoulder, snowflakes gently falling around him. Background: softly glowing Christmas lights, blurred winter street or cozy festive studio with bokeh. Mood: warm, festive, magical, yet modern. Camera: 3/4 body shot, portrait 35mm cinematic look, shallow depth of field, natural tones, soft film grain for realism.
+--ar 9:16 --v 6 --style raw --quality 2 --s 400

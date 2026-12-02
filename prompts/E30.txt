@@ -1,0 +1,9 @@
+Use this photo attached to create a nano banana safe hyper-realistic, cinematic portrait that precisely matches the reference image: a young woman captured in a soft three-quarter side profile, seated and turning her head gently upward and backward toward the camera, her gaze angled slightly above eye level. Her expression is calm, dreamy, and subtly wistful, with relaxed facial muscles, softly opened eyes, and naturally parted lips.
+Her makeup is extremely natural and minimal, emphasizing real skin texture. Dewy, luminous skin with a warm undertone; light peach blush; barely-there warm eyeshadow; natural brows; long natural lashes; and soft rosy glossy lips.
+Her hair is long, thick, and loosely wavy with an intentionally imperfect, slightly messy texture. Warm chestnut-brown hair with golden highlights, visible flyaway strands frozen by flash.
+She wears a {argument name="dress color" default="yellow"} sleeveless dress with thin spaghetti straps, lightweight and flowing, slightly sheer, resting naturally on her shoulder.
+The background is densely filled with {argument name="flower color" default="yellow"} flowers and soft greenery, closely surrounding the subject, softly blurred with shallow depth of field and creamy bokeh.
+Camera perspective: close-up to medium close-up shot, positioned slightly behind and below the subject’s shoulder, emphasizing her profile, neck, and shoulder line.
+Lighting (strict): harsh direct on-camera flash always on, combined with strong ambient sunlight. Hard specular highlights on skin, sharp contrast, crisp texture, visible flash falloff, frozen hair detail, slight overexposure in highlights. No soft lighting, no diffusion.
+Color grading / filter: warm golden tones preserved, high clarity, subtle film grain, raw editorial finish.
+Mood & atmosphere: dreamy yet raw, intimate, nostalgic, sun-soaked, cinematic realism.

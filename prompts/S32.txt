@@ -1,0 +1,30 @@
+{
+  "generation_request": {
+    "meta_data": { "tool": "NanoBananaPro", "task_type": "photorealistic_multi_panel_grid", "version": "v1.0" },
+    "output_settings": {
+      "layout": { "type": "2x2_grid", "border": "thin_white_gutter", "frame_consistency_rule": "same_person_same_outfit_same_resort" },
+      "aspect_ratio": "4:5", "resolution": "ultra_high_res", "render_style": "bright_high_exposure_winter"
+    },
+    "reference_constraints": {
+      "character_reference_image": "UPLOAD_REF_IMAGE", "use_reference_face_only": true, "identity_lock": true, "strict_face_match": true
+    },
+    "global_prompt": {
+      "scene": "Wooden balcony of a luxury ski chalet. Snowy mountain peaks in the background. Bright blinding winter sun, blue sky. High-end atmosphere.",
+      "subject": {
+        "type": "influencer",
+        "identity": "same person as reference image",
+        "hair": "blown out straight hair with a thick white faux-fur headband",
+        "makeup": "sunscreen glow, glossy lips, rosy cheeks from cold",
+        "outfit": "fitted white thermal bodysuit, huge white moon boots, oversized mirrored ski goggles (around neck or on head)",
+        "prop": "glass of champagne or hot chocolate"
+      },
+      "camera": { "capture": "portrait mode natural light", "lens_equivalent": "35mm", "focus": "subject", "depth_of_field": "background mountains blurred" }
+    },
+    "frames": [
+      { "frame_id": "A", "position": "top_left", "shot_type": "leaning_railing", "pose": "Leaning back against the wooden railing, holding the drink, looking at the view with a smile.", "expression": "happy, rich vibe" },
+      { "frame_id": "B", "position": "top_right", "shot_type": "close_up_goggles", "pose": "Adjusting the ski goggles on top of head. Hand blocking the bright sun from eyes.", "expression": "squinting playfully" },
+      { "frame_id": "C", "position": "bottom_left", "shot_type": "sitting_on_snow", "pose": "Sitting on a patch of snow on the deck/bench, legs extended showing off the moon boots.", "expression": "cool, relaxed" },
+      { "frame_id": "D", "position": "bottom_right", "shot_type": "looking_back", "pose": "Turned away from camera, looking at the mountains, hair blowing slightly.", "expression": "n/a" }
+    ]
+  }
+}

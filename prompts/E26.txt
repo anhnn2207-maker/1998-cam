@@ -1,0 +1,10 @@
+{
+  "Objective": "Create a 3x3 grid photo collage with vintage 70s film aesthetics",
+  "FaceReference": {"Mode": "Strict face preservation", "Instruction": "Use uploaded reference for exact facial features", "Consistency": "Face identical across all nine frames"},
+  "GridComposition": {"Layout": "3x3 grid", "PoseVariety": ["Leaning on vintage car", "Cigarette prop pose", "Sunglasses reflection", "Hitchhiking gesture", "Sitting on car hood", "Wind in hair", "Through car window", "Walking empty road", "Polaroid candid"]},
+  "PersonaDetails": {"Subject": {"Type": "Same as reference", "Wardrobe": "Vintage denim jacket, band tee, high-waisted flares, aviators", "OverallPresence": "Retro cool, free spirit"}},
+  "Environment": {"Setting": "Desert highway, vintage car", "Background": "Open road, blue sky, retro signage", "Lighting": {"Style": "Natural harsh sunlight", "Quality": "Film grain, light leaks"}},
+  "ImageQuality": {"Resolution": "Kodak Portra 400 emulation", "Aesthetic": "70s road trip editorial"},
+  "NegativePrompt": ["digital sharpness", "modern elements", "different face", "altered facial features"],
+  "ResponseFormat": {"Layout": "3x3 grid", "AspectRatio": "1:1"}
+}

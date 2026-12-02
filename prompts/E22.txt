@@ -1,0 +1,28 @@
+Create image: A hyper-photorealistic mirror selfie of the same subject in the attached image, preserving facial features and proportions.
+
+Main subject / quality details:
+Standing in front of mirror, holding phone, natural skin texture with visible pores.
+
+Expression or mood:
+{argument name="expression" default="Soft confident smile"}, relaxed posture, casual self-capture moment.
+
+Camera settings:
+Strong CCD digicam aesthetic: direct flash, harsh shadow behind subject, bright facial highlights, visible grain, slight color inconsistency. Portra 400 skin rendering layered: warm balanced tones, creamy highlights, muted saturation.
+
+Makeup style:
+Douyin make up, glossy pink lips, brushed up brows, thin wing eyeliner. Wispy lashes, {argument name="eye color" default="hazelnut"} contact lenses and soft blush.
+
+Hair:
+Long length styled hair with soft waves, slight volume, natural shine. Messy and windswept.
+
+Outfit:
+{argument name="outfit" default="Fitted ribbed orange button-up mini dress"}, body-hugging silhouette.
+
+Background:
+Bedroom with white sheets, neutral wall, visible shadow cast by flash, minimal decor.
+
+Composition:
+Mirror framing with phone visible, slightly off-center, vertical crop, candid imperfect alignment.
+
+Negative prompt:
+no AI plastic look, no symmetry perfection, no cinematic color grading, no HDR

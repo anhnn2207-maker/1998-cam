@@ -1,0 +1,15 @@
+NEW YEAR PROMPT GEMINI
+
+Crea tu propia fotografía con calidad de estudio usando Gemini. 
+
+Prompt en los comentarios. 
+
+Editorial portrait with projected number 2026 in white. Using the reference image as a STRICT AND NON-NEGOTIABLE source, preserve the EXACT likeness, facial structure, body proportions, and natural hair of the person.
+
+Person leaning casually against dark wall with large projected "2026" behind. Relaxed posture, one hand resting on wall, other at side. Strong directional light creates bold graphic shadows across body, partially intersecting with numerals. Wearing structured black blazer with sleeves casually rolled up, over short-sleeve beige shirt.
+
+White light projection of "2026". Natural, contemplative gaze slightly away from camera.
+
+High contrast, dramatic shadows. Minimalist composition with casual elegance. Low-angle shot.
+
+fashion editorial, cinematic lighting, graphic shadows, white light projection, contemplative pose, low angle --ar 9:16 --style raw

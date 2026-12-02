@@ -1,0 +1,15 @@
+PRESERVE 100% LIKENESS: do not change the facial features, proportions, shape of the nose/lips/eyes, or the color and texture of the hair. The face must remain recognizable.
+
+A spontaneous nighttime shot, a candid moment caught in motion. Shot on an iPhone at night with direct flash. Candid night aesthetic.
+
+POSE: the girl is positioned in the lower-right part of the frame. Her head is sharply turning to the side, leaning toward a huge bouquet — motion blur on the face and hair caused by the head movement, her gaze directed toward the flowers, while the face remains recognizable. One hand holds a huge XXL bouquet of white and pink peonies, while the other arm is extended to the side, touching the car.
+
+HAIR: casually tied up, with loose strands around the face blurred by motion.
+
+CLOTHING: an oversized white T-shirt, casually worn.
+
+ENVIRONMENT: nighttime beside a car. A vast expanse of black night sky occupies most of the upper frame. The direct built-in flash sharply illuminates the girl and the bouquet, with deep dark shadows surrounding them and the background falling into darkness. Overexposed flash highlights on the white T-shirt and peony petals.
+
+Vintage film: noticeable analog grain, slightly faded colors, subtle vignette, warm skin tone. The image fills the entire frame edge-to-edge, NO white border, full-bleed. Handheld, slightly imperfect framing. Raw, unedited shot with no retouching.
+
+--ar 9:16 --raw --style motion 50

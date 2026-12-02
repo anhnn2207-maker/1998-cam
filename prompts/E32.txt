@@ -1,0 +1,14 @@
+{
+  "prompt": {
+    "action": "Buat gambar dari foto ini tanpa mengubah wajah",
+    "subject": "Seorang wanita muda berpose berdiri santai sambil bersandar di sudut ruangan, satu tangan dimasukkan ke dalam saku celana depan, tangan lainnya memegang kacamata di dekat mata",
+    "clothing": "Kaos oblong (t-shirt) hitam lengan pendek oversized dengan sablon grafis retro di dada bertuliskan 'IVE SCOUT' dan 'AMERICA' dengan aksen bintang-bintang kecil berwarna pastel (kuning dan biru muda), celana jeans denim panjang bergaya acid-wash atau grunge berwarna abu-abu gelap pudar",
+    "accessories": "Kacamata berbingkai hitam tebal (dipegang, tidak dipakai sepenuhnya), kalung rantai perak berlapis (layering), rantai celana (waist chain) perak yang menjuntai dari saku dengan ornamen/gantungan kecil berbentuk figur",
+    "environment": "Sudut koridor atau ruangan interior minimalis, terdapat bingkai pintu atau panel berwarna abu-abu gelap di sisi kiri, dinding belakang berwarna putih polos",
+    "lighting": "Pencahayaan flash kamera langsung (direct flash photography), menciptakan bayangan tubuh yang tajam dan gelap menempel pada dinding di belakang subjek, nuansa warna agak dingin (cool tone)",
+    "camera": "Sudut pandang sejajar mata (eye-level), estetika kamera point-and-shoot atau foto candid smartphone",
+    "style": "Gaya Streetwear Y2K, casual K-pop idol look, urban fashion, estetika retro flash",
+    "facial_expression": "Pose percaya diri dan playful (detail wajah dan rambut tidak dideskripsikan sesuai instruksi)",
+    "camera_size": "9:16 Vertical Aspect Ratio"
+  }
+}

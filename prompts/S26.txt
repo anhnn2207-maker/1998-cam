@@ -1,0 +1,16 @@
+Hướng dẫn tạo ảnh với Gemini
+
+1. Mở Google Gemini 
+2. Tải lên hình ảnh của bạn 
+3. Sao chép và dán prompt 
+
+Close-up portrait in the snow with blue scarf
+Based on this reference face image, create a three-frame Cinematic Photo Set of close-ups of a young person in the snowy mountains at sunset, expressed in surreal detail.
+The character has light, flowing hair. The character wears a long black woolen coat, a thick blue woolen scarf, and blue gloves. Snow falls lightly, condensing on the hair, shoulders, and shirt, creating a lyrical winter atmosphere by the quiet ice lake.
+• Frame 1: Close-up from behind the shoulder — The character tilts his head slightly to look at the distant mountains in the sunset, snow falls lightly on his hair and shoulders.
+• Frame 2: Medium shot of half-body tilted to the side — The character holds a bouquet of flowers, slightly raises his head to catch the snow, his breath creates a misty mist in the cold air.
+• Frame 3: Close-up of the face — The blue sunset light reflects lightly on the face, snow clings to the scarf and hair, the gaze is deep and dreamy.
+The background is a distant snow-covered forest and river, blurred to emphasize the facial emotions.
+Lighting: natural at sunset, mixed with soft flash, highlighting the contrast between the white snow and the blue on the scarf.
+Style: cinematic, realistic, romantic winter, fine film grain, shallow DOF, soft light.
+Layout: 16:9 vertical frame, three frames stacked from top to bottom like a seamless cinematic photo, maintaining the same atmosphere of falling snow throughout, the character occupies more of the frame.

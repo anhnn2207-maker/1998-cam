@@ -1,0 +1,19 @@
+1. Open Gemini 📲
+2. Upload photo:📸
+3. Paste reminder:👇
+
+Create an ultra-realistic cinematic winter night scene composed of three distinct frames within one image.
+Frame 1 (top):
+A wide winter landscape with a small wooden cabin standing alone in the middle of a vast snow-covered field, surrounded by tall pine trees heavily covered in snow. Warm yellow light glows softly from the cabin windows, contrasting with the cold surroundings. Above, a dark star-filled night sky is filled with vivid green and turquoise aurora borealis flowing smoothly across the sky.
+Frame 2 (middle):
+Using the exact face, hairstyle, facial structure, eyes, nose, lips, and expression from the uploaded reference image (identity lock, same person, no identity change).
+The person stands on a frozen snowy plain at night, wearing a white wool overcoat and a black scarf wrapped neatly around the neck, dark inner clothing underneath.
+The posture is body slightly angled sideways, with the head turned back, looking over the shoulder toward the camera, creating a subtle, cinematic over-the-shoulder pose. The expression is calm and contemplative.
+Behind, the aurora borealis softly illuminates the face and coat, creating gentle highlights along the cheek, shoulder, and collar, with natural cinematic shadows.
+Frame 3 (bottom):
+The same person appears in a wider scene, body turned away from the camera, head tilted upward looking at the aurora. The figure is shown as a soft silhouette, backlit by glowing green and turquoise aurora filling the night sky. The white overcoat and long black scarf are outlined by subtle rim light, with the scarf flowing gently in the cold wind.
+Overall atmosphere: serene, magical, contemplative, cinematic winter fantasy realism.
+Lighting: natural aurora light combined with soft moonlight, realistic shadow depth.
+Color grading: cold blue–green tones contrasted with warm yellow cabin light.
+Camera & style: professional photography, cinematic composition, HDR, shallow depth of field where appropriate.
+Quality: 8K, ultra-detailed, photorealistic, high realism, no distortion.

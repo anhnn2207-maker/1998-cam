@@ -1,0 +1,63 @@
+{
+  "Objective": "Generate an ultra-realistic 8K cinematic full-size winter portrait of the subject sitting gracefully in the snowy landscapes of Jammu & Kashmir.",
+  
+  "Identity_Safety": "Maintain facial features, hairstyle, and overall appearance consistent with the provided reference image.",
+
+  "Subject": {
+    "Appearance": {
+      "Expression": "Confident yet relaxed",
+      "Posture": "Sitting on a snow-covered rock or bench with one leg slightly bent and hands relaxed naturally",
+      "Accessories": {
+        "Eyewear": "Green circle sunglasses",
+        "Watch": "Touch-circle smartwatch",
+        "Phone": "iPhone 16 Pro Max in hand"
+      }
+    },
+    "Wardrobe": {
+      "Jacket": "Premium winter fashion fur-lined puffer jacket",
+      "Shirt": "Maroon t-shirt",
+      "Pants": "Baggy jeans",
+      "Shoes": "Leather trekking boots"
+    }
+  },
+
+  "Scene_Description": {
+    "Location": "Snowy landscapes of Jammu & Kashmir",
+    "Environment": {
+      "Setting": "Open snowy terrain with natural Himalayan ambiance",
+      "Weather": "Gentle snowfall",
+      "Details": [
+        "Snow-covered ground and rocks",
+        "Majestic mountainous background"
+      ]
+    },
+    "Atmosphere": "Cinematic, serene, majestic winter environment with deep realism and soft mood"
+  },
+
+  "Lighting": {
+    "Type": "Soft natural winter lighting",
+    "Effects": [
+      "Clean highlights on face and jacket",
+      "Subtle shadows for depth",
+      "Snow particles illuminated softly in the air"
+    ]
+  },
+
+  "Visual_Style": {
+    "Resolution": "8K ultra-realistic",
+    "Aesthetic": "Cinematic outdoor portrait",
+    "Detail_Characteristics": [
+      "High texture detail in clothing and snow",
+      "Natural skin pores and sharp facial clarity",
+      "Realistic reflections on sunglasses",
+      "Depth-rich snowy landscape"
+    ],
+    "Color_Profile": "Cool winter tones with natural maroon, denim, and earthy boot accents"
+  },
+
+  "Output_Requirements": {
+    "Format": "Image",
+    "Quality": "Cinematic-grade, full-body ultra-realistic portrait",
+    "Orientation": "Full-size vertical or landscape composition"
+  }
+}

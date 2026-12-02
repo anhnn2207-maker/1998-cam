@@ -1,0 +1,30 @@
+{
+  "main_prompt": "A candid high-angle full-shot of a young woman reclining on a messy bed, wearing a black zip-up hoodie and white crew socks, leaning her head on her hand with a bored or contemplative expression. The bed has cream-colored textured sheets and a wooden headboard. Scattered in the foreground are a brown leather vest, a patterned silk scarf, and a black Prada water bottle. The lighting is soft and warm with a vintage film grain aesthetic.",
+  "subject_details": {
+    "appearance": "Young woman, long natural blonde hair, loose wavy.",
+    "expression": "Contemplative, slightly bored, neutral gaze, resting cheek on right hand.",
+    "pose": "Reclining on back, legs extended but relaxed, body angled slightly diagonally across the bed."
+  },
+  "apparel": {
+    "upper_body": "Black long-sleeve zip-up hooded sweatshirt, slightly cropped or tucked.",
+    "lower_body": "Black fitted shorts or bodysuit (barely visible), white ribbed crew socks pulled up."
+  },
+  "environment": {
+    "setting": "Bedroom, messy unmade bed.",
+    "background": "Wooden mid-century modern headboard, large cream-colored pillows, a beige sweater draped carelessly over the background pillow.",
+    "surfaces": "Textured white or cream bedspread (waffle weave or wrinkled cotton)."
+  },
+  "props_and_clutter": {
+    "foreground_items": [
+      "Brown vintage leather vest or corset top",
+      "Folded silk scarf with polka dot and floral pattern",
+      "Black insulated water bottle with white logo text ({argument name="water bottle brand" default="Prada"} style)"
+    ]
+  },
+  "technical_aspects": {
+    "camera_angle": "High-angle shot, looking down at the subject (approx 45 degrees or overhead).",
+    "lighting": "Soft ambient indoor light, possibly mixed with a direct on-camera flash for a 'snapshot' look.",
+    "style": "Candid, lifestyle photography, film grain, vintage 90s aesthetic, soft focus.",
+    "color_palette": "Muted earth tones, cream, beige, black, and brown."
+  }
+}

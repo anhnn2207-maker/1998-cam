@@ -1,0 +1,7 @@
+Preserve my face and beard
+
+100%) Moody half-body portrait of a {argument name="subject" default="Indian young man"} in a {argument name="clothing" default="matte black parka"} and leather gloves, breath fog in cold air; standing by a snow-dusted wooden fence with a dim cabin glowing in the distance; light snowfall streaks, cinematic backlight; hyperreal facial detail with visible pores and micro facial hair; Leica SL2 + APO-
+
+Summicron-St 50mm f/2, Rembrandt-style contrast; lowkey palette, {argument name="style" default="Balenciaga winter editorial"}
+
+-profile gu23rmv -ar 2:3 - quality 2 - style raw -v 7

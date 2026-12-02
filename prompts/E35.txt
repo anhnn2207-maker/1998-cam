@@ -1,0 +1,59 @@
+Ultra-realistic flash photography of the subject from the reference image sitting in the backseat of a luxury car at night.
+
+She is reclining naturally across a black leather seat, holding a smartphone casually in one hand.
+
+Wardrobe:
+Black lace-trim camisole (non-sheer, modest coverage)
+Dark tailored shorts
+Layered gold necklaces
+Gold bracelets
+Subtle ankle jewelry
+
+Body proportions must remain EXACTLY as in the reference image.
+No reshaping, no waist cinching, no curve exaggeration.
+
+Car interior:
+Dark leather upholstery
+Wood trim panels
+Subtle reflections on window glass
+Night city reflections visible outside
+
+Lighting:
+Direct on-camera flash
+Sharp highlights
+Natural skin texture
+High contrast
+Glossy but realistic skin response to flash
+No studio diffusion
+
+Style:
+Cinematic nightlife aesthetic
+Editorial fashion photography
+35mm lens look
+Shallow depth of field
+High detail
+Luxury atmosphere
+
+--------------------------------------
+
+SETTINGS:
+Resolution: 1024x1792
+Lighting: Direct flash + nighttime ambient background
+Camera: 35mm equivalent, f1.8, ISO 800
+Quality: High detail, photorealistic
+
+--------------------------------------
+
+NEGATIVE PROMPT:
+body reshaping, waist cinching, exaggerated curves,
+face alteration, hair recolor,
+ethnicity change, age shift,
+plastic skin, glam filter,
+blurry, low resolution,
+overexposed highlights,
+distorted anatomy,
+extra limbs,
+poorly drawn hands,
+oversaturated colors,
+cartoon, illustration, CGI,
+watermark, text, logo

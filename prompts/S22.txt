@@ -1,0 +1,19 @@
+NEW YEAR GEMINI PROMPT 
+
+Crea tu propia fotografía con calidad de estudio usando Gemini. 
+
+Prompt en los comentarios. 
+
+Cinematic winter portrait with prominent snow numerals. Using the reference image as a STRICT AND NON-NEGOTIABLE source, preserve the EXACT likeness, facial structure, body proportions, and natural hair of the person.
+
+Person sitting directly on and between large sculpted snow numbers "2 0 2 6". Each number approximately person-height with clean carving, person positioned centrally among them. Wearing white faux-fur coat, light grey high-collar sweater, slim white pants, and dark grey winter boots. One hand resting on thigh, facing camera.
+
+Snow numbers "2026" clearly readable with crisp edges and smooth surfaces, light frost detailing. Integral foreground elements, not background.
+
+Background: snow-covered mountains softly blurred. Sky: winter twilight with peach, pink, lavender, and light blue gradients.
+
+Soft diffused lighting illuminating both person and snow numbers clearly. Cool blue shadows with warm sunset accents.
+
+Shallow depth of field keeping face and nearest snow numbers sharp. Winter atmosphere.
+
+cinematic portrait, winter scenery, snow numerals, foreground elements, twilight lighting, hyperrealistic, snowy mountains --ar 16:9 --style raw

@@ -1,0 +1,23 @@
+👉Hướng dẫn tạo ảnh 
+
+#cinematic
+
+ bằng 
+
+#gemini
+
+
+- Bước 1: Tải ảnh cá nhân của bạn
+- Bước 2: Nhập câu lệnh có sẵn theo mẫu bên dưới.
+
+Giữ gương mặt giống hệt nhân vật của ảnh tham chiếu này, hãy tạo ảnh theo prompt sau:
+
+Chụp cảnh một chàng trai trong nhà hàng châu Âu sang trọng, góc máy xéo và khung hình zoom xa hơn để thấy rõ cửa sổ lớn và cây thông Noel khổng lồ trang trí bằng đèn và nơ đỏ. Nhân vật nhìn sang một bên, tay cầm ly thủy tinh trong tư thế tự nhiên.
+
+Trang phục: blazer đen tối giản, chất liệu mỏng, cổ áo mở nhẹ để lộ lớp áo trong tối màu; phần tay áo ôm nhẹ. Nhân vật đeo vòng tay bạc mảnh ở cổ tay phải, phản chiếu ánh sáng nến tinh tế.
+
+Tông màu ảnh tối hơn và sâu hơn giống ảnh gốc, ánh sáng ấm nhưng được cân bằng để không ám vàng da. Bàn tiệc với nến và ly thủy tinh mờ nhẹ để tạo không khí sang trọng.
+
+Phong cách ảnh: phim 35mm, film grain mạnh và rõ, độ nét mềm analog, màu trầm – tương phản thấp – hơi lạnh để giữ tông da tự nhiên. Vibe editorial fashion và cinematic.
+
+Không thay đổi kiểu tóc hay cấu trúc gương mặt nhân vật.
