@@ -1,13 +1,15 @@
 {
   "code": "E05",
-  "restored_at": "2026-12-02T09:23:23",
-  "prompt": "prompts/E05.txt",
-  "prompt_mode": "original-only",
-  "prompt_sha256": "6724fa39dcf21cfd51bbc5ee25771ed9e70642d7bca1aec6e29a67ae2e040e99",
-  "source_example": "ref/01-1998-vibe__05-red-sky-car-flash.webp",
-  "source_example_sha256": "e517e25ba090842c62e45e66e5d516e915a0c119962cbbbd4d7f731756e7c997",
-  "removed_replacement_files": [
-    "E05-red-sky-car-flash_input.png",
-    "E05-red-sky-car-flash_output.png"
-  ]
+  "updated_at": "2026-12-02T10:20:27",
+  "sources": {
+    "Auburn-Haired Road Trip Portrait.png": "E05-red-sky-car-flash_input.png",
+    "Flash-Lit Redhead in a Sunset Car.png": "E05-red-sky-car-flash_output.png"
+  },
+  "sha256": {
+    "input": "80cd27e6b44dcd2fc3751a362327bf8f5e08a40c5638517769fb5859fe4cdf12",
+    "output": "42e0af1f4d44d19d50d1497934c14421aaa2f07de76038292dfd424c338f96e3"
+  },
+  "image_policy": "Exact owner-supplied image bytes: image 1 input, image 2 output.",
+  "prompt_mode": "original-only; unchanged",
+  "prompt_sha256": "6724fa39dcf21cfd51bbc5ee25771ed9e70642d7bca1aec6e29a67ae2e040e99"
 }
