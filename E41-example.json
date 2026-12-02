@@ -1,16 +1,16 @@
 {
   "code": "E41",
-  "updated_at": "2026-12-02T08:37:21",
+  "updated_at": "2026-12-02T08:44:22",
   "owner_correction": true,
   "sources": {
-    "dd22f60ed19851c60889.jpg": "E41-newspaper-room-film_input.jpg",
-    "Cozy Cafe Portrait with Cat.png": "E41-newspaper-room-film_output.png"
+    "Cozy Cafe Portrait with Cat.png": "E41-newspaper-room-film_input.png",
+    "dd22f60ed19851c60889.jpg": "E41-newspaper-room-film_output.jpg"
   },
   "sha256": {
-    "input": "1abc62b3a4f77a24d534d5cc8e5996199c04b39166015e01f0dbe436c3bbafa4",
-    "output": "5bf3ca10d91363cb0ae675c1bb9cc33031bc167205eac9372f4affd248631a49"
+    "input": "5bf3ca10d91363cb0ae675c1bb9cc33031bc167205eac9372f4affd248631a49",
+    "output": "1abc62b3a4f77a24d534d5cc8e5996199c04b39166015e01f0dbe436c3bbafa4"
   },
-  "image_policy": "Use exact owner-specified output then input; both bytes unchanged. Deleted previous active pair.",
-  "prompt_sha256": "4c269b4c93d7e2c2ffb77317d5955ab5bef377f81c5cdb4e0c38f8c42a04d9b7",
+  "image_policy": "Owner requested swap of previous pair; neutral input, amber output. Exact source bytes preserved.",
+  "prompt_sha256": "12c7e1d59e52de62f4c603b9bcf8abcf8da801bb9a87f9cb274412c2cea74b74",
   "prompt_validation": "visually adapted; not generation-tested"
 }

@@ -1,15 +1,15 @@
 {
   "code": "E03",
-  "updated_at": "2026-12-02T08:26:20",
+  "updated_at": "2026-12-02T08:44:22",
   "sources": {
-    "Joyful Festival Dance with Pink Flowers.png": "E03-hong-kong-reverie_input.png",
-    "Joyful Festival Dance with Inflatable Flowers.png": "E03-hong-kong-reverie_output.png"
+    "Golden-Hour Gingham Street Style.jpg": "E03-hong-kong-reverie_input.jpg",
+    "Neon Night in Hong Kong.png": "E03-hong-kong-reverie_output.png"
   },
   "sha256": {
-    "input": "fc79ec5f0e864e3d73947ce1a21c6f2a2b11d544ee667cd41af85ce5985fa9f8",
-    "output": "c86a97f9a0d93dba28b625ef4d4fd008cbdfa4c640d48c975317f344a5298b09"
+    "input": "5cd2eef88abe9d18d3f1274a7e732395c10b01f58a672c040118d9884feb6389",
+    "output": "27513956acff487aeafbe80dac44917769d0192f445bd61264df23f9d4ad5f83"
   },
-  "image_policy": "Owner-supplied input and output unchanged; renamed with template code.",
-  "prompt_sha256": "2c375771d5abbb876f34fc9a9f0539f975880f901f141167e048d9edb06451e1",
+  "image_policy": "Exact owner-supplied image bytes; previous festival pair removed. Shared original input retained in its work folder.",
+  "prompt_sha256": "efc4c4e3709b4e6aa350214d6d5d38d55d26a6bdba3a7e11408a7b92a03fcff3",
   "prompt_validation": "visually adapted; not generation-tested"
 }
