@@ -1,0 +1,15 @@
+{
+  "code": "E01",
+  "updated_at": "2026-12-02T10:05:57",
+  "sources": {
+    "Cozy Blonde Portrait on Floral Bedding.png": "E01-amber-after-hours_input.png",
+    "Vintage Flash Portrait on Floral Bedding.png": "E01-amber-after-hours_output.png"
+  },
+  "sha256": {
+    "input": "a488c8eb37e8df2c2faa8d9a53c58a795adbfb82542122519e709947a68d143b",
+    "output": "583900fd6ffb1aab464dde6e958d7fe2fd866eea510ea46b043acc746aeb4645"
+  },
+  "image_policy": "Exact owner-supplied image bytes: Cozy input, Vintage Flash output.",
+  "prompt_mode": "original-only; unchanged",
+  "prompt_sha256": "f33befc90af1022259e2f293a19650fc61d301a8cfb0693282b94884e96a8b30"
+}
