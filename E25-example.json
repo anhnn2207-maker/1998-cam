@@ -1,8 +1,13 @@
 {
   "code": "E25",
-  "selected": "2026-12-01",
-  "input": "img/E25-input.jpg",
-  "output": "img/E25-output.jpg",
+  "restored_at": "2026-12-02T08:58:03",
   "prompt": "prompts/E25.txt",
-  "note": "Owner corrected target from E49 to E25. The output originally supplied under an E49 filename is now the approved E25 warm saturated film example. Prompt visually adapted; exact generation wording not supplied and revised wording not separately rendered."
+  "prompt_mode": "original-only",
+  "prompt_sha256": "267c601b17c8d58852877f9ad8b0039264f9d6c2c3209500f3d9d62f2c79268d",
+  "source_example": "ref/01-1998-vibe__25-white-dress-afterparty.webp",
+  "pair_status": "Original historical pair unavailable locally and absent from published Git history; restored original source-example-only state.",
+  "removed_replacement_files": [
+    "E25-white-dress-afterparty_input.jpg",
+    "E25-white-dress-afterparty_output.png"
+  ]
 }
