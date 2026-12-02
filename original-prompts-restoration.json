@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T14:02:35",
+  "updated_at": "2026-12-02T14:43:24",
   "policy": "Unfinished templates show/use original author prompts except explicit owner-supplied revised-prompt exceptions; completed templates retain their current settings.",
-  "original_only_unfinished_count": 84,
+  "original_only_unfinished_count": 83,
   "codes": [
     "E02",
     "E07",
@@ -54,7 +54,6 @@
     "S13",
     "S14",
     "S15",
-    "S16",
     "S17",
     "S18",
     "S19",
@@ -103,6 +102,7 @@
     "E32",
     "E41",
     "S03",
+    "S16",
     "S27",
     "S48"
   ],

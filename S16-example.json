@@ -1,0 +1,16 @@
+{
+  "code": "S16",
+  "updated_at": "2026-12-02T14:43:24",
+  "sources": {
+    "ChatGPT Image Dec 2, 2026, 02_34_58 PM.webp": "S16-christmas-gift-box-lounge_input.webp",
+    "Cozy Christmas Portrait by the Tree.png": "S16-christmas-gift-box-lounge_output.png"
+  },
+  "sha256": {
+    "input": "9d816287217b2db38d44ec1799fa5fd1ce46047e48badbc5535240b96aba7bcf",
+    "output": "98cce9e31c56cec61e434e4a29c346baa6062ac25ee3632fad4bcea05bc8d6f3"
+  },
+  "image_policy": "Exact owner-supplied bytes: image 1 input, image 2 output.",
+  "effect": "toggle",
+  "prompt_mode": "original-only; unchanged",
+  "prompt_sha256": "d77fccf7f885b603fbf58f1816fdcad111a2f8189c67dc7f46f03d303d2ce574"
+}
