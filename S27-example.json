@@ -1,0 +1,15 @@
+{
+  "code": "S27",
+  "updated_at": "2026-12-02T10:45:17",
+  "sources": {
+    "Contemplative Winter Portrait.png": "S27-blue-scarf-snow-forest_input.png",
+    "Snowy Portrait in a Winter Forest.png": "S27-blue-scarf-snow-forest_output.png"
+  },
+  "sha256": {
+    "input": "13f19ad5a9f6896e8abbefb800abb865d4d93499f88433f479d79a25d1e38db2",
+    "output": "5aff65e0cf2339cb7bf9d2c17b97de287c4f4b75c5c7170571935c6f66db2361"
+  },
+  "image_policy": "Exact owner-supplied image bytes: image 1 input, image 2 output.",
+  "prompt_mode": "original-only; unchanged",
+  "prompt_sha256": "2f89248f876e4893d48b65337c2169fd5a0ab5acc4ae68f42c11c92e81da75ab"
+}
