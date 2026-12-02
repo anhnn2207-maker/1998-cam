@@ -1,0 +1,13 @@
+{
+  "code": "S18",
+  "restored_at": "2026-12-02T13:54:04",
+  "prompt": "prompts/S18.txt",
+  "prompt_mode": "original-only",
+  "prompt_sha256": "81af3568b44bc6aab2eab310a6cbcec193b75950e82c142442e4e6d2501c4d96",
+  "source_example": "ref/02-seasonal-next-60-days__18-snow-pines-flash.webp",
+  "source_example_sha256": "ed726c9bab7172cbf671dc88bbb1485ef47eafd7b316df624f53630590140700",
+  "removed_replacement_files": [
+    "S18-snow-pines-flash_input.jpg",
+    "S18-snow-pines-flash_output.png"
+  ]
+}
