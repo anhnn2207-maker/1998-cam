@@ -56,11 +56,12 @@
 
   /* swipe: hover / drag, soft divider */
   .fx-swipe { cursor: ew-resize; touch-action: pan-y; }
-  .fx-swipe .before { -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--p) - 1.2%), transparent calc(var(--p) + 1.2%));
-    mask-image: linear-gradient(90deg, #000 calc(var(--p) - 1.2%), transparent calc(var(--p) + 1.2%)); }
-  .line { position: absolute; top: 0; bottom: 0; left: var(--p); width: 2.5px; margin-left: -1.25px; pointer-events: none;
-    background: linear-gradient(180deg, transparent 0%, rgba(255,255,255,.9) 25%, rgba(255,255,255,.9) 75%, transparent 100%);
-    filter: blur(1px); box-shadow: 0 0 13px 1px rgba(255,255,255,.4); opacity: 0; transition: opacity .25s; }
+  .fx-swipe .before { -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--p) - 0.5%), transparent calc(var(--p) + 0.5%));
+    mask-image: linear-gradient(90deg, #000 calc(var(--p) - 0.5%), transparent calc(var(--p) + 0.5%)); }
+  /* hairline: ~1px, brightest mid-height, blurring away to nothing at top and bottom */
+  .line { position: absolute; top: 0; bottom: 0; left: var(--p); width: 1px; margin-left: -.5px; pointer-events: none;
+    background: linear-gradient(180deg, transparent 4%, rgba(255,255,255,.35) 22%, rgba(255,255,255,.95) 50%, rgba(255,255,255,.35) 78%, transparent 96%);
+    filter: blur(.4px) drop-shadow(0 0 2px rgba(255,255,255,.35)); opacity: 0; transition: opacity .25s; }
   .fx-swipe.on .line { opacity: 1; }
   /* toggle overlay sit centred a little below the middle so they never cover the face */
   .rng { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; pointer-events: none; }
