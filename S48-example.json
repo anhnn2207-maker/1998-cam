@@ -1,0 +1,17 @@
+{
+  "code": "S48",
+  "updated_at": "2026-12-02T14:02:35",
+  "sources": {
+    "ChatGPT Image Dec 2, 2026, 01_56_43 PM.webp": "S48-black-puffer-snow-selfie_input.webp",
+    "ChatGPT Image Dec 2, 2026, 01_56_48 PM.png": "S48-black-puffer-snow-selfie_output.png"
+  },
+  "sha256": {
+    "input": "d086e603d064e7495e80174d071b71de75c89b7181342f658dd38559c67936cc",
+    "output": "f88b37b77c4a584af9fa8c04fe4cc82df618264b55d3004b86ed182eeeaa9848"
+  },
+  "image_policy": "Exact owner-supplied image bytes: image 1 input, image 2 output.",
+  "prompt_mode": "original-and-owner-supplied-revised",
+  "prompt": "prompts/S48.txt",
+  "prompt_sha256": "b0cb32c965da5b8e5146792feb1593eed4a6159bd2bebed43471195d36d64523",
+  "prompt_validation": "Exact owner-supplied wording; not independently generation-tested"
+}

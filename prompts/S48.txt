@@ -1,54 +1,43 @@
-{
-  "pose": {
-    "description": "She holds the camera with her left hand, positioned slightly below eye level, capturing her face from a confident upward angle; lips softly parted, expression calm yet intense."
-  },
-  "background": {
-    "description": "A dark winter night sky with faint, lightly frosted tree branches barely visible, adding a dramatic atmosphere."
-  },
-  "atmosphere": {
-    "description": "Cold, cinematic, and raw winter energy; a stylish modern snowy portrait with natural texture and detail."
-  },
-  "reference_style": {
-    "description": "Conceptual variant.",
-    "details": {
-      "shot": "A close-up outdoor selfie taken at night during heavy snowfall.",
-      "subject": "The woman’s facial features match the reference image exactly.",
-      "skin": {
-        "description": "Natural tone with visible, realistic skin texture. Her cheeks are slightly flushed from the cold."
-      },
-      "snow_details": {
-        "description": "Snowflakes rest on her lashes and hair."
-      },
-      "outfit": {
-        "description": "She wears a black faux-fur winter hat almost fully covered in snow, and a shiny black puffer jacket with snow dusted across the shoulders and collar."
-      },
-      "camera": {
-        "description": "She is taking the selfie with her left hand."
-      },
-      "lighting": {
-        "description": "Soft, cold night lighting from above and slightly in front, creating a subtle glow on her cheeks and gentle highlights on the jacket."
-      }
-    }
-  },
-  "negative_prompt": {
-    "description": [
-      "blurry face",
-      "altered facial features",
-      "incorrect facial structure",
-      "distorted proportions",
-      "extra limbs",
-      "extra fingers",
-      "missing fingers",
-      "deformed eyes",
-      "inaccurate expression",
-      "unrealistic skin texture",
-      "plastic skin",
-      "oversoftened skin",
-      "unnatural lighting",
-      "harsh shadows",
-      "artifacts",
-      "pixelation",
-      "low resolution"
-    ]
-  }
-}
+Create an extremely realistic nighttime winter selfie based on the uploaded reference photo. Preserve the woman's exact facial identity, facial structure, hairstyle, expression, body proportions, and all recognizable details. Do not modify or beautify her face.
+
+
+
+**Subject & Pose:**\
+A young blonde woman taking a close-up outdoor selfie with her left hand, camera held slightly below eye level. Her lips are softly parted, with a calm, confident expression. Long, naturally wavy blonde hair falls over her shoulders.
+
+
+
+**Outfit:**\
+A large fluffy black faux-fur winter hat, heavily dusted with fresh white snow, and a glossy black oversized puffer jacket with visible snow accumulated naturally on the shoulders, sleeves, and collar.
+
+
+
+**Background:**\
+A dark winter night with bare tree branches in the background, lightly covered in snow. Heavy snowfall with a mixture of fine snowflakes and a few larger flakes closer to the camera.
+
+
+
+**Color Grading & Lighting — IMPORTANT:**\
+Apply a cinematic winter color grade inspired by professional blue-and-orange night photography.
+
+- Deep, rich midnight navy blue and cool charcoal tones in the background.
+- Strong but natural cool blue tones on the snow, tree branches, and shadow areas.
+- A subtle warm amber-orange light source coming from the upper left background, creating a beautiful warm-versus-cold contrast.
+- The warm orange light should softly illuminate the edges of her blonde hair and some falling snowflakes.
+- Keep the woman's skin naturally warm, with soft rosy cheeks and realistic pink tones. Do not make her skin blue or overly orange.
+- Snow should appear crisp, bright white with subtle icy blue shadows.
+- The black puffer jacket should have deep glossy blacks with defined blue-toned reflections and realistic highlights.
+- Rich contrast, deep shadows, luminous highlights, and cinematic color depth without looking artificially processed.
+- Maintain a slightly moody, dramatic winter-night atmosphere.
+
+**Camera & Photography:**\
+Authentic smartphone front-camera selfie, natural handheld framing, realistic phone-camera details, subtle digital grain, sharp facial focus, natural skin pores and texture. A subtle direct phone-camera flash combined with ambient blue night lighting and warm background illumination.
+
+
+
+The final image should look like a real spontaneous winter selfie taken outdoors at night, with beautiful cinematic blue-orange color grading, not a professional studio portrait or an AI-generated fashion photograph.
+
+
+
+**Negative Prompt:**\
+Altered face, different identity, changed facial structure, beauty filter, plastic skin, excessive skin smoothing, artificial facial symmetry, overexposed face, excessive orange skin, completely blue skin, flat lighting, yellow color cast, oversaturated colors, fake HDR, excessive glow, artificial snow effects, cartoon appearance, CGI, blurry face, distorted hands, extra fingers, missing fingers, unnatural hair, low resolution..
