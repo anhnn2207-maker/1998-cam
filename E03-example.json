@@ -1,6 +1,6 @@
 {
   "code": "E03",
-  "updated_at": "2026-12-02T08:44:22",
+  "updated_at": "2026-12-02T08:50:08",
   "sources": {
     "Golden-Hour Gingham Street Style.jpg": "E03-hong-kong-reverie_input.jpg",
     "Neon Night in Hong Kong.png": "E03-hong-kong-reverie_output.png"
@@ -10,6 +10,6 @@
     "output": "27513956acff487aeafbe80dac44917769d0192f445bd61264df23f9d4ad5f83"
   },
   "image_policy": "Exact owner-supplied image bytes; previous festival pair removed. Shared original input retained in its work folder.",
-  "prompt_sha256": "efc4c4e3709b4e6aa350214d6d5d38d55d26a6bdba3a7e11408a7b92a03fcff3",
-  "prompt_validation": "visually adapted; not generation-tested"
+  "prompt_sha256": "caca180ed5720be1a2ac6491d71379602a8b3e390a8ae7dc58c8eda1187ffbe4",
+  "prompt_validation": "Exact owner-supplied wording; not generation-tested"
 }
