@@ -1,13 +1,16 @@
 {
   "code": "E41",
-  "updated_at": "2026-12-02T08:24:07",
-  "input": "/Users/anhnn2207/Downloads/1988/E41-newspaper-room-film_input.png",
-  "input_sha256": "9443dfc10517e5f195d56ec83ca0960cc19b2ea18eef0a61819171ab9c2307bb",
-  "output": "/Users/anhnn2207/Downloads/1988/E41-newspaper-room-film_output.png",
-  "output_sha256": "6a62ca0ebc9aaf08c53868d161183f6ca6102fda900ade434b3f6e4c57ead7a9",
-  "output_policy": "Owner-supplied output copied unchanged; old active E41 pair deleted.",
-  "prompt_sha256": "f6f2124032fd1feaf09e5c3ef4fd2fa1af10385596b60f43999743aa4c9c51b4",
-  "prompt_validation": "visually-adapted; not generation-tested",
-  "provider_input_edit": "OpenAI built-in image_gen",
-  "comparison": "/Users/anhnn2207/Downloads/1998-input/so-sanh/E41-natural-input-vs-output.jpg"
+  "updated_at": "2026-12-02T08:37:21",
+  "owner_correction": true,
+  "sources": {
+    "dd22f60ed19851c60889.jpg": "E41-newspaper-room-film_input.jpg",
+    "Cozy Cafe Portrait with Cat.png": "E41-newspaper-room-film_output.png"
+  },
+  "sha256": {
+    "input": "1abc62b3a4f77a24d534d5cc8e5996199c04b39166015e01f0dbe436c3bbafa4",
+    "output": "5bf3ca10d91363cb0ae675c1bb9cc33031bc167205eac9372f4affd248631a49"
+  },
+  "image_policy": "Use exact owner-specified output then input; both bytes unchanged. Deleted previous active pair.",
+  "prompt_sha256": "4c269b4c93d7e2c2ffb77317d5955ab5bef377f81c5cdb4e0c38f8c42a04d9b7",
+  "prompt_validation": "visually adapted; not generation-tested"
 }
