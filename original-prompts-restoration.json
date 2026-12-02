@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T10:45:17",
-  "policy": "All unfinished templates show/use only exact original author prompt; completed templates unchanged.",
-  "original_only_unfinished_count": 86,
+  "updated_at": "2026-12-02T11:24:53",
+  "policy": "Unfinished templates show/use original author prompts except explicit owner-supplied revised-prompt exceptions; completed templates retain their current settings.",
+  "original_only_unfinished_count": 85,
   "codes": [
     "E02",
     "E06",
@@ -24,7 +24,6 @@
     "E29",
     "E30",
     "E31",
-    "E32",
     "E33",
     "E34",
     "E35",
@@ -105,5 +104,8 @@
     "S03",
     "S18",
     "S27"
+  ],
+  "revised_prompt_exceptions": [
+    "E32"
   ]
 }

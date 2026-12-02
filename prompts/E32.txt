@@ -1,14 +1,23 @@
-{
-  "prompt": {
-    "action": "Buat gambar dari foto ini tanpa mengubah wajah",
-    "subject": "Seorang wanita muda berpose berdiri santai sambil bersandar di sudut ruangan, satu tangan dimasukkan ke dalam saku celana depan, tangan lainnya memegang kacamata di dekat mata",
-    "clothing": "Kaos oblong (t-shirt) hitam lengan pendek oversized dengan sablon grafis retro di dada bertuliskan 'IVE SCOUT' dan 'AMERICA' dengan aksen bintang-bintang kecil berwarna pastel (kuning dan biru muda), celana jeans denim panjang bergaya acid-wash atau grunge berwarna abu-abu gelap pudar",
-    "accessories": "Kacamata berbingkai hitam tebal (dipegang, tidak dipakai sepenuhnya), kalung rantai perak berlapis (layering), rantai celana (waist chain) perak yang menjuntai dari saku dengan ornamen/gantungan kecil berbentuk figur",
-    "environment": "Sudut koridor atau ruangan interior minimalis, terdapat bingkai pintu atau panel berwarna abu-abu gelap di sisi kiri, dinding belakang berwarna putih polos",
-    "lighting": "Pencahayaan flash kamera langsung (direct flash photography), menciptakan bayangan tubuh yang tajam dan gelap menempel pada dinding di belakang subjek, nuansa warna agak dingin (cool tone)",
-    "camera": "Sudut pandang sejajar mata (eye-level), estetika kamera point-and-shoot atau foto candid smartphone",
-    "style": "Gaya Streetwear Y2K, casual K-pop idol look, urban fashion, estetika retro flash",
-    "facial_expression": "Pose percaya diri dan playful (detail wajah dan rambut tidak dideskripsikan sesuai instruksi)",
-    "camera_size": "9:16 Vertical Aspect Ratio"
-  }
-}
+Create an ultra-realistic photograph based on the reference image. Preserve the exact facial identity if a reference face is provided.
+
+Subject: A beautiful young American woman with warm medium-brown skin, naturally voluminous curly dark brown hair, and a confident, playful expression.
+
+Pose: Standing casually while leaning against the corner of a room. One hand is tucked into the front pocket of her jeans, while the other hand holds thick black-framed glasses near her eyes.
+
+Clothing: Oversized black short-sleeve T-shirt with a vintage retro graphic print featuring the words "IVE SCOUT" and "AMERICA", decorated with small pastel yellow and light blue stars. Faded dark gray acid-wash grunge denim jeans with a loose fit.
+
+Accessories: Thick black-framed glasses, layered silver chain necklaces, and a dangling silver waist chain with a small figurine charm.
+
+Environment: Minimalist indoor hallway. A dark charcoal-gray door frame or wall panel on the left, with a dark gray textured wall behind the subject. Keep the background simple and understated.
+
+Lighting: Direct on-camera flash photography, creating strong contrast and a sharp, dark shadow behind the subject. Slightly warm highlights on the skin, deep shadows, rich blacks and natural skin tones.
+
+Color grading and film aesthetic: Richer and slightly more saturated colors, deeper contrast, warm cinematic undertones, muted charcoal-gray background, subtle vintage film color grading. Add fine natural 35mm film grain, slightly faded film texture, deep blacks and warm highlights. The wall should be noticeably darker than the original, creating a moody, artistic atmosphere. Colors should look bold and vivid but remain realistic, not overly saturated. Authentic analog film photography aesthetic.
+
+Camera: Eye-level perspective, candid smartphone or point-and-shoot camera snapshot, direct flash, realistic photographic texture.
+
+Style: Y2K streetwear, casual American fashion, K-pop-inspired styling, vintage 2000s flash photography, effortless urban editorial.
+
+Image quality: Photorealistic, anatomically correct face, realistic hands and fingers, natural hair strands, accurate clothing textures, no AI artifacts, no distorted facial features.
+
+Aspect ratio: 9:16 vertical.

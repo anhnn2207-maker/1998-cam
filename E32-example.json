@@ -1,0 +1,9 @@
+{
+  "code": "E32",
+  "updated_at": "2026-12-02T11:24:53",
+  "prompt_mode": "original-and-owner-supplied-revised",
+  "prompt": "prompts/E32.txt",
+  "prompt_sha256": "8755f90c73085a8d7fc8726d437514040bb6e6931a16d6d44a3cd3e684708372",
+  "prompt_validation": "Exact owner-supplied wording; not generation-tested",
+  "image_policy": "Existing original author cover unchanged; no input/output pair supplied."
+}
