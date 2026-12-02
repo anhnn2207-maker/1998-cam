@@ -1,9 +1,17 @@
 {
   "code": "E32",
-  "updated_at": "2026-12-02T11:24:53",
+  "updated_at": "2026-12-02T11:40:41",
   "prompt_mode": "original-and-owner-supplied-revised",
   "prompt": "prompts/E32.txt",
   "prompt_sha256": "8755f90c73085a8d7fc8726d437514040bb6e6931a16d6d44a3cd3e684708372",
   "prompt_validation": "Exact owner-supplied wording; not generation-tested",
-  "image_policy": "Existing original author cover unchanged; no input/output pair supplied."
+  "image_policy": "Exact owner-supplied image bytes: Cool Grunge input, Flashlit Vintage Americana output.",
+  "sources": {
+    "Cool Grunge Portrait with Graphic Tee.png": "E32-hallway-streetwear-flash_input.png",
+    "Flashlit Vintage Americana Portrait.png": "E32-hallway-streetwear-flash_output.png"
+  },
+  "sha256": {
+    "input": "163ef6d9ae74239901692d8f834348615ab0cdf6fb2ad67385f467630ae6a519",
+    "output": "6fa754bf870b5c4ba76b229abf19634f113cd08a26b40f210199427c98198656"
+  }
 }
