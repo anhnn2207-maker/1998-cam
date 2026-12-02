@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-02T09:02:29",
+  "updated_at": "2026-12-02T09:23:23",
   "policy": "All unfinished templates show/use only exact original author prompt; completed templates unchanged.",
-  "original_only_unfinished_count": 88,
+  "original_only_unfinished_count": 89,
   "codes": [
     "E01",
     "E02",
+    "E05",
     "E06",
     "E07",
     "E08",
@@ -95,7 +96,6 @@
   "completed_unchanged": [
     "E03",
     "E04",
-    "E05",
     "E10",
     "E11",
     "E21",
