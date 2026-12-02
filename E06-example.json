@@ -1,0 +1,11 @@
+{
+  "code": "E06",
+  "updated_at": "2026-12-02T10:39:57",
+  "sources": {
+    "Fisheye Cat and Market Chase.png": "E06-cat-chase-ccd_output.png"
+  },
+  "output_sha256": "604eb51fbb409ca977045b20332a03152f0e258bc5b764388c2c04eff480113d",
+  "pair_status": "output-only; no input; single still cover; remains unfinished",
+  "prompt_mode": "original-only; unchanged",
+  "original_author_artwork_preserved": "ref/01-1998-vibe__06-cat-chase-ccd.webp"
+}
