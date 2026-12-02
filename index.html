@@ -235,8 +235,8 @@ const lbl = (cmp, t) => cmp.querySelectorAll(".lbl").forEach(l => l.textContent 
 const cls = (cmp, on, off) => { on && on.split(" ").forEach(c => cmp.classList.add(c)); off && off.split(" ").forEach(c => cmp.classList.remove(c)); };
 const STEPS = {
   blend: [
-    [c => c.classList.remove("b"), 3800],        // input dissolves → hold the 1998 output
-    [c => c.classList.add("b"), 2200],           // ease back to the input, short hold
+    [c => c.classList.remove("b"), 2600],        // input dissolves → hold the 1998 output
+    [c => c.classList.add("b"), 1500],           // ease back to the input, short hold
   ],
   toggle: [
     [c => { cls(c, "a", "b"); lbl(c, "AFTER"); }, 4000],
