@@ -1,0 +1,13 @@
+{
+  "code": "E41",
+  "updated_at": "2026-12-02T08:24:07",
+  "input": "/Users/anhnn2207/Downloads/1988/E41-newspaper-room-film_input.png",
+  "input_sha256": "9443dfc10517e5f195d56ec83ca0960cc19b2ea18eef0a61819171ab9c2307bb",
+  "output": "/Users/anhnn2207/Downloads/1988/E41-newspaper-room-film_output.png",
+  "output_sha256": "6a62ca0ebc9aaf08c53868d161183f6ca6102fda900ade434b3f6e4c57ead7a9",
+  "output_policy": "Owner-supplied output copied unchanged; old active E41 pair deleted.",
+  "prompt_sha256": "f6f2124032fd1feaf09e5c3ef4fd2fa1af10385596b60f43999743aa4c9c51b4",
+  "prompt_validation": "visually-adapted; not generation-tested",
+  "provider_input_edit": "OpenAI built-in image_gen",
+  "comparison": "/Users/anhnn2207/Downloads/1998-input/so-sanh/E41-natural-input-vs-output.jpg"
+}
