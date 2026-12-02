@@ -1,15 +1,15 @@
 {
   "code": "E41",
-  "updated_at": "2026-12-02T09:01:10",
+  "updated_at": "2026-12-02T09:12:30",
   "sources": {
-    "Cozy Cafe Portrait with Cat.png": "E41-newspaper-room-film_input.png",
+    "Moody Café Portrait with Cat and Newspaper Wall.png": "E41-newspaper-room-film_input.png",
     "Moody Retro Hong Kong Portrait.png": "E41-newspaper-room-film_output.png"
   },
   "sha256": {
-    "input": "5bf3ca10d91363cb0ae675c1bb9cc33031bc167205eac9372f4affd248631a49",
+    "input": "222e48427c734e6221dff9d552066d83e11cde219da068e8a9518303a52bf701",
     "output": "67034a0f1124ecf7437e2dc83d8db163d4a279360625f8b5b3320cb467ab1411"
   },
-  "image_policy": "Current neutral input unchanged. Output replaced by exact owner-supplied Moody Retro Hong Kong Portrait.png; previous output deleted.",
+  "image_policy": "Input replaced by exact owner-supplied Moody Café Portrait with Cat and Newspaper Wall.png; previous input deleted. Output and original-only prompt unchanged.",
   "prompt_mode": "original-only",
   "prompt_sha256": "348c305ca6171482b5af3d8ec4a6f262f72ac9bb3ab4549494ce914b3ba0041e"
 }
