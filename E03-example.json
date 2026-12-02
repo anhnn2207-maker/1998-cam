@@ -1,0 +1,15 @@
+{
+  "code": "E03",
+  "updated_at": "2026-12-02T08:26:20",
+  "sources": {
+    "Joyful Festival Dance with Pink Flowers.png": "E03-hong-kong-reverie_input.png",
+    "Joyful Festival Dance with Inflatable Flowers.png": "E03-hong-kong-reverie_output.png"
+  },
+  "sha256": {
+    "input": "fc79ec5f0e864e3d73947ce1a21c6f2a2b11d544ee667cd41af85ce5985fa9f8",
+    "output": "c86a97f9a0d93dba28b625ef4d4fd008cbdfa4c640d48c975317f344a5298b09"
+  },
+  "image_policy": "Owner-supplied input and output unchanged; renamed with template code.",
+  "prompt_sha256": "2c375771d5abbb876f34fc9a9f0539f975880f901f141167e048d9edb06451e1",
+  "prompt_validation": "visually adapted; not generation-tested"
+}
