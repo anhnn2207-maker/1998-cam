@@ -1,0 +1,11 @@
+{
+  "code": "E28",
+  "updated_at": "2026-12-02T09:52:30",
+  "prompt_mode": "original-only",
+  "prompt_sha256": "a79fb62a8ccfe5fd75ad7016f5de6539aa2b9a69894f12f658714864af893207",
+  "image_policy": "Existing input and output unchanged.",
+  "image_sha256": {
+    "E28-red-satin-lounge_output.png": "e9db0ee11d7549c80ce7527cbba4b64d84d971b8221ebb1ad60195a7c9555b77",
+    "E28-red-satin-lounge_input.png": "590079b3ac3095e4a2bd3bd80547799c21ee20bafb212c7987e6629650fe8a6f"
+  }
+}
