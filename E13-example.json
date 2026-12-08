@@ -1,0 +1,14 @@
+{
+  "code": "E13",
+  "updated_at": "2026-12-08T11:21:17",
+  "sources": {
+    "Ảnh ChatGPT 11_14_05 8 thg 12, 2026.webp": "E13-rooftop-last-light_output.webp",
+    "Glamorous Rooftop Wine Portrait.png": "E13-rooftop-last-light_input.png"
+  },
+  "sha256": {
+    "output": "449ae4e87c5b659719dd49de2ef09fea5f4a47a7073dd0447a30e65b13b737b4",
+    "input": "6b034189a28a2cb75a92f368124552f9b1428c38db699d87d454a32cb53bfbe2"
+  },
+  "image_policy": "Owner explicitly specified image #1 as output and image #2 as input. Exact original bytes preserved.",
+  "prompt_mode": "original-only; unchanged"
+}
