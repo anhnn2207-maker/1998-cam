@@ -1,0 +1,14 @@
+{
+  "code": "E10",
+  "updated_at": "2026-12-08T11:18:12",
+  "sources": {
+    "Ảnh ChatGPT 11_17_02 8 thg 12, 2026.webp": "E10-window-stripe-flash_input.webp",
+    "Golden Sunlight Cozy Portrait.png": "E10-window-stripe-flash_output.png"
+  },
+  "sha256": {
+    "input": "c6d1ea187dd201db9a1138c67b1453b37aa0b5cb8dc51355b72bf83a04456182",
+    "output": "289009a1bbccd9347e144e118fd9fdaeae5e2d4b53a1459713b7cdd4c832b0f3"
+  },
+  "image_policy": "Owner-supplied image #1 is input; image #2 is output. Original bytes preserved.",
+  "prompt_mode": "unchanged"
+}
